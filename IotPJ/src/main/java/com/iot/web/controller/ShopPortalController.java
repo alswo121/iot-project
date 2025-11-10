@@ -11,7 +11,7 @@ public class ShopPortalController {
     @GetMapping({"/", "/catalog"})
     public String catalog() {
         // templates/user/catalog.html
-        return "user/catalog";
+        return "shop/index";
     }
 
     /** 사용자 주문 목록 */
@@ -32,6 +32,7 @@ public class ShopPortalController {
     @GetMapping("/cart")
     public String cart() {
         // templates/user/cart/cart.html
-        return "user/cart/cart";
+        return "cart/index";
     }
+    
 }
